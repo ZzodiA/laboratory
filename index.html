@@ -6,12 +6,62 @@
     <link rel="stylesheet" type="text/css" href="style.css">
 </head>
 <body>
-    <h1>Hi! It's Simon's Cat</h1>
-    <p>We can talk about CDN today.</p>
-    <img src="images/kitten.jpg" alt="Кысь">
-    <nav>
-        <a href="about/">About</a> |
-        <a href="blog/post1.html">Blog</a>
+
+    <nav class="top-nav">
+        <div class="nav-container">
+            <div class="nav-tile">
+                <a href="/about/" class="tile-link">About</a>
+            </div>
+
+            <div class="nav-tile dropdown-parent">
+                <a href="/blog/post1.html" class="tile-link">Blog</a>
+                <ul class="dropdown-menu">
+                    <li><a href="/cats/description.html">Мир кошачьих (Описание)</a></li>
+                    <li><a href="/cats/hunting.html">Охота (Видео)</a></li>
+                    <li><a href="/cats/sounds.html">Звуки кошек</a></li>
+                    <li><a href="/cats/article.html">Научная статья (PDF)</a></li>
+                </ul>
+            </div>
+
+            <div class="nav-tile"><a href="#" class="tile-link">Меню 3</a></div>
+            <div class="nav-tile"><a href="#" class="tile-link">Меню 4</a></div>
+            <div class="nav-tile"><a href="#" class="tile-link">Меню 5</a></div>
+            <div class="nav-tile"><a href="#" class="tile-link">Меню 6</a></div>
+            <div class="nav-tile"><a href="#" class="tile-link">Меню 7</a></div>
+        </div>
     </nav>
+
+    <h1>Hi! It's Simon's Cat</h1>
+    <p>We can talk about cats and CDN today.</p>
+    <img src="images/kitten.jpg" alt="Кысь">
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function() {
+            const dropdownParents = document.querySelectorAll('.dropdown-parent');
+            
+            dropdownParents.forEach(parent => {
+                let timeout;
+                
+                parent.addEventListener('mouseenter', () => {
+                    clearTimeout(timeout);
+                    const menu = parent.querySelector('.dropdown-menu');
+                    if(menu) {
+                        menu.style.opacity = '1';
+                        menu.style.visibility = 'visible';
+                    }
+                });
+
+                parent.addEventListener('mouseleave', () => {
+                    timeout = setTimeout(() => {
+                        const menu = parent.querySelector('.dropdown-menu');
+                        if(menu) {
+                            menu.style.opacity = '0';
+                            menu.style.visibility = 'hidden';
+                        }
+                    }, 400); 
+                });
+            });
+        });
+    </script>
 </body>
 </html>
