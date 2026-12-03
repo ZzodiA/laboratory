@@ -128,3 +128,50 @@ a:focus {
     background-color: #555555;
     color: #ffd700 !important;
 }
+
+
+@media screen and (max-width: 768px) {
+    
+    body {
+        padding-top: 80px !important;
+    }
+
+    .nav-container {
+        justify-content: flex-start;
+        overflow-x: auto;
+        padding: 0 10px;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .nav-container::-webkit-scrollbar {
+        display: none;
+    }
+
+    .nav-tile {
+        flex: 0 0 auto;
+        margin: 0 5px;
+    }
+
+    .tile-link {
+        padding: 8px 15px;
+        font-size: 14px;
+        white-space: nowrap;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+    
+    p {
+        font-size: 15px;
+        line-height: 1.5;
+    }
+
+    .pdf-container {
+        height: 500px; 
+    }
+
+    .video-container {
+        border-width: 1px;
+    }
+}
