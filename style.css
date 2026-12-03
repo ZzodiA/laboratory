@@ -6,9 +6,9 @@ body {
     background-attachment: fixed;
     background-color: #2b2b2b;
 
+    padding-top: 100px; 
     margin: 0;
     min-height: 100vh;
-    padding: 40px;
     box-sizing: border-box;
 
     font-family: Arial, sans-serif;
@@ -31,16 +31,100 @@ a,
 a:link,
 a:visited,
 a:active {
-    color: #ffd700;            /* Жёлтый */
+    color: #ffd700;        
     text-decoration: underline;
     -webkit-tap-highlight-color: transparent;
 }
 
 a:hover {
-    color: #ffff99;            /* Светло-жёлтый при наведении */
+    color: #ffff99;        
 }
 
 a:focus {
     outline: 2px solid #ffd700;
     outline-offset: 2px;
+}
+
+.top-nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: rgba(43, 43, 43, 0.95);
+    backdrop-filter: blur(10px);
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.5);
+    padding: 10px 0;
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.nav-tile {
+    position: relative;
+    flex: 1; 
+    text-align: center;
+    margin: 0 5px;
+}
+
+.tile-link {
+    display: block;
+    background-color: #ffd700;
+    color: #000000 !important;
+    text-decoration: none !important;
+    padding: 12px 10px;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.nav-tile:hover .tile-link {
+    background-color: #ffffff;
+}
+
+.dropdown-menu {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background-color: #333333;
+    list-style: none;
+    padding: 10px 0;
+    margin: 0;
+    border-radius: 0 0 8px 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(10px);
+    transition: all 0.3s ease;
+    
+    padding-top: 15px; 
+    margin-top: -5px; 
+}
+
+.dropdown-parent:hover .dropdown-menu {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.dropdown-menu li a {
+    display: block;
+    color: #ffffff !important;
+    text-decoration: none !important;
+    padding: 10px 15px;
+    font-size: 14px;
+    transition: background 0.2s;
+    text-align: left;
+}
+
+.dropdown-menu li a:hover {
+    background-color: #555555;
+    color: #ffd700 !important;
 }
