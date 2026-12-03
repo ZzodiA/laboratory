@@ -2,7 +2,7 @@
 <html lang="ru">
 <head>
     <meta charset="UTF-8">
-    <title>Статья о кошачьих</title>
+    <title>Научная статья</title>
     <link rel="stylesheet" href="../style.css">
     <style>
         .pdf-container {
@@ -11,8 +11,11 @@
             margin-top: 20px;
             border: 2px solid #ffd700;
             border-radius: 8px;
-            background-color: #fff;
+            background-color: #ffffff;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.5);
         }
+        
         iframe {
             width: 100%;
             height: 100%;
@@ -21,12 +24,29 @@
     </style>
 </head>
 <body>
-    <nav>
-        <a href="../index.html">Главная</a> | 
-        <a href="description.html">Описание</a> | 
-        <a href="hunting.html">Охота</a> | 
-        <a href="sounds.html">Звуки</a> | 
-        <a href="article.html">Статья</a>
+
+    <nav class="top-nav">
+        <div class="nav-container">
+            <div class="nav-tile">
+                <a href="/about/" class="tile-link">About</a>
+            </div>
+
+            <div class="nav-tile dropdown-parent">
+                <a href="/blog/post1.html" class="tile-link">Blog</a>
+                <ul class="dropdown-menu">
+                    <li><a href="/cats/description.html">Мир кошачьих (Описание)</a></li>
+                    <li><a href="/cats/hunting.html">Охота (Видео)</a></li>
+                    <li><a href="/cats/sounds.html">Звуки кошек</a></li>
+                    <li><a href="/cats/article.html">Научная статья (PDF)</a></li>
+                </ul>
+            </div>
+
+            <div class="nav-tile"><a href="#" class="tile-link">Меню 3</a></div>
+            <div class="nav-tile"><a href="#" class="tile-link">Меню 4</a></div>
+            <div class="nav-tile"><a href="#" class="tile-link">Меню 5</a></div>
+            <div class="nav-tile"><a href="#" class="tile-link">Меню 6</a></div>
+            <div class="nav-tile"><a href="#" class="tile-link">Меню 7</a></div>
+        </div>
     </nav>
 
     <h1>Научная статья</h1>
@@ -40,6 +60,26 @@
     </div>
 
     <br>
-    <p><a href="../index.html">← Вернуться на главную</a></p>
+    <p><a href="/index.html">← Вернуться на главную</a></p>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function() {
+            const dropdownParents = document.querySelectorAll('.dropdown-parent');
+            dropdownParents.forEach(parent => {
+                let timeout;
+                parent.addEventListener('mouseenter', () => {
+                    clearTimeout(timeout);
+                    const menu = parent.querySelector('.dropdown-menu');
+                    if(menu) { menu.style.opacity = '1'; menu.style.visibility = 'visible'; }
+                });
+                parent.addEventListener('mouseleave', () => {
+                    timeout = setTimeout(() => {
+                        const menu = parent.querySelector('.dropdown-menu');
+                        if(menu) { menu.style.opacity = '0'; menu.style.visibility = 'hidden'; }
+                    }, 400); 
+                });
+            });
+        });
+    </script>
 </body>
 </html>
