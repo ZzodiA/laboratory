@@ -2,12 +2,60 @@
 <html lang="ru">
 <head>
     <meta charset="UTF-8">
-    <title>My first blog post</title>
+    <title>Первая запись блога</title>
     <link rel="stylesheet" href="../style.css">
 </head>
 <body>
-    <h1>First blog post</h1>
-    <p>This is my first static page in this project</p>
-    <p><a href="../index.html">← Back to main page</a></p>
+
+    <nav class="top-nav">
+        <div class="nav-container">
+            <div class="nav-tile">
+                <a href="/about/" class="tile-link">About</a>
+            </div>
+
+            <div class="nav-tile dropdown-parent">
+                <a href="/blog/post1.html" class="tile-link">Blog</a>
+                <ul class="dropdown-menu">
+                    <li><a href="/cats/description.html">Мир кошачьих (Описание)</a></li>
+                    <li><a href="/cats/hunting.html">Охота (Видео)</a></li>
+                    <li><a href="/cats/sounds.html">Звуки кошек</a></li>
+                    <li><a href="/cats/article.html">Научная статья (PDF)</a></li>
+                </ul>
+            </div>
+
+            <div class="nav-tile"><a href="#" class="tile-link">Меню 3</a></div>
+            <div class="nav-tile"><a href="#" class="tile-link">Меню 4</a></div>
+            <div class="nav-tile"><a href="#" class="tile-link">Меню 5</a></div>
+            <div class="nav-tile"><a href="#" class="tile-link">Меню 6</a></div>
+            <div class="nav-tile"><a href="#" class="tile-link">Меню 7</a></div>
+        </div>
+    </nav>
+
+    <h1>Первая запись блога</h1>
+    <p>Это статическая страница в подкаталоге /blog/.</p>
+    
+    <img src="../images/kitten.jpg" alt="Котенок" style="max-width: 300px; border-radius: 8px; margin: 20px 0;">
+
+    <p><a href="/index.html">← Вернуться на главную</a></p>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function() {
+            const dropdownParents = document.querySelectorAll('.dropdown-parent');
+            dropdownParents.forEach(parent => {
+                let timeout;
+                parent.addEventListener('mouseenter', () => {
+                    clearTimeout(timeout);
+                    const menu = parent.querySelector('.dropdown-menu');
+                    if(menu) { menu.style.opacity = '1'; menu.style.visibility = 'visible'; }
+                });
+                parent.addEventListener('mouseleave', () => {
+                    timeout = setTimeout(() => {
+                        const menu = parent.querySelector('.dropdown-menu');
+                        if(menu) { menu.style.opacity = '0'; menu.style.visibility = 'hidden'; }
+                    }, 400); 
+                });
+            });
+        });
+    </script>
 </body>
 </html>
