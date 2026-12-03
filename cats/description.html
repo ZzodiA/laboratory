@@ -32,81 +32,98 @@
             font-size: 0.9em;
             margin-top: 10px;
             font-weight: bold;
-            color: #ffd700;
+            color: #ffd700; 
         }
     </style>
 </head>
 <body>
-    <nav>
-        <a href="../index.html">Главная</a> | 
-        <a href="description.html">Описание</a> | 
-        <a href="hunting.html">Охота</a> | 
-        <a href="sounds.html">Звуки</a> | 
-        <a href="article.html">Статья</a>
+
+    <nav class="top-nav">
+        <div class="nav-container">
+            <div class="nav-tile">
+                <a href="/about/" class="tile-link">About</a>
+            </div>
+
+            <div class="nav-tile dropdown-parent">
+                <a href="/blog/post1.html" class="tile-link">Blog</a>
+                <ul class="dropdown-menu">
+                    <li><a href="/cats/description.html">Мир кошачьих (Описание)</a></li>
+                    <li><a href="/cats/hunting.html">Охота (Видео)</a></li>
+                    <li><a href="/cats/sounds.html">Звуки кошек</a></li>
+                    <li><a href="/cats/article.html">Научная статья (PDF)</a></li>
+                </ul>
+            </div>
+
+            <div class="nav-tile"><a href="#" class="tile-link">Меню 3</a></div>
+            <div class="nav-tile"><a href="#" class="tile-link">Меню 4</a></div>
+            <div class="nav-tile"><a href="#" class="tile-link">Меню 5</a></div>
+            <div class="nav-tile"><a href="#" class="tile-link">Меню 6</a></div>
+            <div class="nav-tile"><a href="#" class="tile-link">Меню 7</a></div>
+        </div>
     </nav>
 
     <h1>Семейство кошачьих (Felidae)</h1>
     
     <p>Семейство кошачьих — одно из самых удивительных и разнообразных семейств отряда хищных. Оно включает в себя как грозных львов и тигров, так и миниатюрных домашних любимцев. Эволюция кошачьих длилась миллионы лет, создав идеальных хищников с невероятной гибкостью, острым слухом, превосходным зрением и смертоносными когтями.</p>
     
-    <p>Все кошачьи — облигатные хищники, что означает, что их рацион состоит исключительно из мяса. Строение их тела идеально приспособлено для скрытного передвижения и молниеносного нападения. Большинство видов ведут одиночный образ жизни, за исключением львов и некоторых других, которые живут прайдами.</p>
+    <p>Все кошачьи — облигатные хищники, что означает, что их рацион состоит исключительно из мяса. Строение их тела идеально приспособлено для скрытного передвижения и молниеносного нападения.</p>
 
     <p>Ниже представлена галерея различных представителей этого удивительного семейства:</p>
 
     <div class="cat-gallery">
         <figure>
             <img src="../images/gepard.jpg" alt="Гепард">
-            <figcaption>Гепард (Acinonyx jubatus)</figcaption>
+            <figcaption>Гепард</figcaption>
         </figure>
         
         <figure>
             <img src="../images/Leopard.jpg" alt="Леопард">
-            <figcaption>Леопард (Panthera pardus)</figcaption>
+            <figcaption>Леопард</figcaption>
         </figure>
         
         <figure>
             <img src="../images/Snow_bars.jpg" alt="Снежный барс">
-            <figcaption>Снежный барс (Panthera uncia)</figcaption>
+            <figcaption>Снежный барс</figcaption>
         </figure>
         
         <figure>
             <img src="../images/Serval.jpg" alt="Сервал">
-            <figcaption>Сервал (Leptailurus serval)</figcaption>
+            <figcaption>Сервал</figcaption>
         </figure>
         
         <figure>
             <img src="../images/karakal.jpg" alt="Каракал">
-            <figcaption>Каракал (Caracal caracal)</figcaption>
+            <figcaption>Каракал</figcaption>
         </figure>
         
         <figure>
             <img src="../images/Clouded_Leopard1.jpg" alt="Дымчатый леопард">
-            <figcaption>Дымчатый леопард (Neofelis nebulosa)</figcaption>
+            <figcaption>Дымчатый леопард</figcaption>
         </figure>
         
         <figure>
             <img src="../images/Persian_sand_CAT.jpg" alt="Песчаная кошка">
-            <figcaption>Песчаная кошка (Felis margarita)</figcaption>
+            <figcaption>Песчаная кошка</figcaption>
         </figure>
         
         <figure>
             <img src="../images/Leopardus_guigna.jpeg" alt="Кодкод">
-            <figcaption>Кодкод (Leopardus guigna)</figcaption>
+            <figcaption>Кодкод</figcaption>
         </figure>
         
         <figure>
             <img src="../images/Kalimantans_cat.jpg" alt="Калимантанская кошка">
-            <figcaption>Калимантанская кошка (Catopuma badia)</figcaption>
+            <figcaption>Калимантанская кошка</figcaption>
         </figure>
         
         <figure>
             <img src="../images/Chinees_cat.jpg" alt="Китайская кошка">
-            <figcaption>Китайская кошка (Felis bieti)</figcaption>
+            <figcaption>Китайская кошка</figcaption>
         </figure>
         
         <figure>
             <img src="../images/fossa.JPG" alt="Фосса">
-            <figcaption>Фосса (Cryptoprocta ferox)</figcaption>
+            <figcaption>Фосса</figcaption>
         </figure>
         
         <figure>
@@ -116,6 +133,26 @@
     </div>
 
     <br><br>
-    <p><a href="../index.html">← Вернуться на главную</a></p>
+    <p><a href="/index.html">← Вернуться на главную</a></p>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function() {
+            const dropdownParents = document.querySelectorAll('.dropdown-parent');
+            dropdownParents.forEach(parent => {
+                let timeout;
+                parent.addEventListener('mouseenter', () => {
+                    clearTimeout(timeout);
+                    const menu = parent.querySelector('.dropdown-menu');
+                    if(menu) { menu.style.opacity = '1'; menu.style.visibility = 'visible'; }
+                });
+                parent.addEventListener('mouseleave', () => {
+                    timeout = setTimeout(() => {
+                        const menu = parent.querySelector('.dropdown-menu');
+                        if(menu) { menu.style.opacity = '0'; menu.style.visibility = 'hidden'; }
+                    }, 400); 
+                });
+            });
+        });
+    </script>
 </body>
 </html>
