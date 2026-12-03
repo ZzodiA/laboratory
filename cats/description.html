@@ -1,1 +1,123 @@
-1
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Семейство кошачьих</title>
+    <link rel="stylesheet" href="../style.css">
+    <style>
+        /* Стили для красивой сетки галереи */
+        .cat-gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+        }
+        .cat-gallery figure {
+            margin: 0;
+            background: rgba(255, 255, 255, 0.1);
+            padding: 10px;
+            border-radius: 8px;
+            text-align: center;
+            transition: transform 0.2s;
+        }
+        .cat-gallery figure:hover {
+            transform: translateY(-5px); /* Легкий эффект при наведении */
+        }
+        .cat-gallery img {
+            width: 100%;
+            height: 200px; /* Фиксированная высота, чтобы сетка была ровной */
+            object-fit: cover; /* Картинки будут обрезаться, но не искажаться */
+            border-radius: 4px;
+        }
+        figcaption {
+            font-size: 0.9em;
+            margin-top: 10px;
+            font-weight: bold;
+            color: #ffd700; /* Желтый цвет для подписей */
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="../index.html">Главная</a> | 
+        <a href="description.html">Описание</a> | 
+        <a href="hunting.html">Охота</a> | 
+        <a href="sounds.html">Звуки</a> | 
+        <a href="article.html">Статья</a>
+    </nav>
+
+    <h1>Семейство кошачьих (Felidae)</h1>
+    
+    <p>Семейство кошачьих — одно из самых удивительных и разнообразных семейств отряда хищных. Оно включает в себя как грозных львов и тигров, так и миниатюрных домашних любимцев. Эволюция кошачьих длилась миллионы лет, создав идеальных хищников с невероятной гибкостью, острым слухом, превосходным зрением и смертоносными когтями.</p>
+    
+    <p>Все кошачьи — облигатные хищники, что означает, что их рацион состоит исключительно из мяса. Строение их тела идеально приспособлено для скрытного передвижения и молниеносного нападения. Большинство видов ведут одиночный образ жизни, за исключением львов и некоторых других, которые живут прайдами.</p>
+
+    <p>Ниже представлена галерея различных представителей этого удивительного семейства:</p>
+
+    <div class="cat-gallery">
+        <!-- Теперь выводим все загруженные вами картинки -->
+        <figure>
+            <img src="../images/gepard.jpg" alt="Гепард">
+            <figcaption>Гепард (Acinonyx jubatus)</figcaption>
+        </figure>
+        
+        <figure>
+            <img src="../images/Leopard.jpg" alt="Леопард">
+            <figcaption>Леопард (Panthera pardus)</figcaption>
+        </figure>
+        
+        <figure>
+            <img src="../images/Snow_bars.jpg" alt="Снежный барс">
+            <figcaption>Снежный барс (Panthera uncia)</figcaption>
+        </figure>
+        
+        <figure>
+            <img src="../images/Serval.jpg" alt="Сервал">
+            <figcaption>Сервал (Leptailurus serval)</figcaption>
+        </figure>
+        
+        <figure>
+            <img src="../images/karakal.jpg" alt="Каракал">
+            <figcaption>Каракал (Caracal caracal)</figcaption>
+        </figure>
+        
+        <figure>
+            <img src="../images/Clouded_Leopard1.jpg" alt="Дымчатый леопард">
+            <figcaption>Дымчатый леопард (Neofelis nebulosa)</figcaption>
+        </figure>
+        
+        <figure>
+            <img src="../images/Persian_sand_CAT.jpg" alt="Песчаная кошка">
+            <figcaption>Песчаная кошка (Felis margarita)</figcaption>
+        </figure>
+        
+        <figure>
+            <img src="../images/Leopardus_guigna.jpeg" alt="Кодкод">
+            <figcaption>Кодкод (Leopardus guigna)</figcaption>
+        </figure>
+        
+        <figure>
+            <img src="../images/Kalimantans_cat.jpg" alt="Калимантанская кошка">
+            <figcaption>Калимантанская кошка (Catopuma badia)</figcaption>
+        </figure>
+        
+        <figure>
+            <img src="../images/Chinees_cat.jpg" alt="Китайская кошка">
+            <figcaption>Китайская кошка (Felis bieti)</figcaption>
+        </figure>
+        
+        <figure>
+            <img src="../images/fossa.JPG" alt="Фосса">
+            <figcaption>Фосса (Cryptoprocta ferox)</figcaption>
+        </figure>
+        
+        <figure>
+            <img src="../images/kitten.jpg" alt="Котенок">
+            <figcaption>Домашний котенок</figcaption>
+        </figure>
+    </div>
+
+    <br><br>
+    <p><a href="../index.html">← Вернуться на главную</a></p>
+</body>
+</html>
